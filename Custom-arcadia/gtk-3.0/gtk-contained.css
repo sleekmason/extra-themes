@@ -19,7 +19,7 @@
  * Base States *
  ***************/
 .background {
-  color: #D6E2E8;
+  color: #DDEAF0;
   background-color: #2C3C4D; }
   .background:backdrop {
     color: #ABB9C2;
@@ -57,7 +57,7 @@
 .view text,
 iconview text,
 textview text {
-  color: #D0E7F2;
+  color: #D5ECF7;
   background-color: #25313D; }
   .view:backdrop, iconview:backdrop,
   .view text:backdrop,
@@ -431,7 +431,7 @@ button {
   border: 1px solid;
   border-radius: 5px;
   transition: all 200ms cubic-bezier(0.25, 0.46, 0.45, 0.94);
-  color: #DAE6ED;
+  color: #D5E9F5;
   outline-color: #39526B;
   border-top-color: shade(#1E2730, 0.96);
   border-right-color: shade(#1E2730, 0.92);
@@ -4366,7 +4366,7 @@ popover.background radiobutton:selected,
   entry selection, modelbutton.flat:selected, popover.background checkbutton:selected,
   popover.background radiobutton:selected,
   .menuitem.button.flat:selected, treeview.view:selected:focus, treeview.view:selected, row:selected, calendar:selected {
-    color: #E6F3FA;
+    color: #EBF8FF;
     outline-color: rgba(255, 255, 255, 0.3); }
     row:selected label:disabled, label:disabled:selected, .selection-mode button.titlebutton:disabled, iconview:disabled:selected:focus, .view:disabled:selected, iconview:disabled:selected, iconview text:disabled:selected:focus,
     textview text:disabled:selected:focus, .view text:disabled:selected, iconview text:disabled:selected,

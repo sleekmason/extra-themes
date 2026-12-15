@@ -8,7 +8,7 @@ menu.items.bg.colorTo: #30302E
 menu.separator.color: #525252
 
 !! Menu text
-menu.items.text.color: #D4CEBD
+menu.items.text.color: #EBE4D1
 menu.items.justify: left
 menu.items.disabled.text.color: #707070
 
@@ -23,7 +23,7 @@ menu.title.text.justify: center
 menu.items.active.bg: raised splitvertical gradient
 menu.items.active.bg.color: #57544E
 menu.items.active.bg.colorTo: #57544E
-menu.items.active.text.color: #F2EBD8
+menu.items.active.text.color: #FAF2DE
 
 !! Titlebar
 window.active.title.bg: flat vertical gradient

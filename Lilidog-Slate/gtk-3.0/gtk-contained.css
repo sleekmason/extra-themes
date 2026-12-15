@@ -19,7 +19,7 @@
  * Base States *
  ***************/
 .background {
-  color: #CADDE0;
+  color: #D7F1F5;
   background-color: #2C3F40; }
   .background:backdrop {
     color: #A6C7C7;
@@ -57,7 +57,7 @@
 .view text,
 iconview text,
 textview text {
-  color: #CDE0E3;
+  color: #DFF4F7;
   background-color: #222F30; }
   .view:backdrop, iconview:backdrop,
   .view text:backdrop,
@@ -173,7 +173,7 @@ entry {
   border: 1px solid;
   border-radius: 5px;
   transition: all 200ms cubic-bezier(0.25, 0.46, 0.45, 0.94);
-  color: #CDE0E3;
+  color: #D6EAED;
   border-color: #3E5557;
   background-color: #222F30;
   box-shadow: inset 0 0 0 1px rgba(57, 142, 231, 0); }
@@ -431,7 +431,7 @@ button {
   border: 1px solid;
   border-radius: 7px;
   transition: all 200ms cubic-bezier(0.25, 0.46, 0.45, 0.94);
-  color: #CDE0E3;
+  color: #D8EDF0;
   outline-color: #527070;
   border-top-color: shade(#213030, 0.8);
   border-right-color: shade(#213030, 0.72);
@@ -2483,7 +2483,7 @@ notebook > header {
         border-color: transparent;
         background-color: transparent; }
     notebook > header tab:checked {
-      color: #C2D6D6;
+      color: #D7EAED;
       background-color: shade(#304647, 1.05);
       border-width: 1px 1px 0 1px; }
       notebook > header tab:checked:backdrop {
@@ -3820,7 +3820,7 @@ filechooserbutton:drop(active) {
     .sidebar treeview iconview:selected,
     .sidebar treeview .view:selected:focus,
     .sidebar treeview iconview:selected:focus {
-      color: #D3EBEB; }
+      color: #DDF2F5; }
     .sidebar row:backdrop,
     .sidebar treeview:backdrop {
       background-color: transparent; }
@@ -4366,7 +4366,7 @@ popover.background radiobutton:selected,
   entry selection, modelbutton.flat:selected, popover.background checkbutton:selected,
   popover.background radiobutton:selected,
   .menuitem.button.flat:selected, treeview.view:selected:focus, treeview.view:selected, row:selected, calendar:selected {
-    color: #DCF5F5;
+    color: #F0FCFF;
     outline-color: rgba(255, 255, 255, 0.3); }
     row:selected label:disabled, label:disabled:selected, .selection-mode button.titlebutton:disabled, iconview:disabled:selected:focus, .view:disabled:selected, iconview:disabled:selected, iconview text:disabled:selected:focus,
     textview text:disabled:selected:focus, .view text:disabled:selected, iconview text:disabled:selected,

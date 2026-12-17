@@ -19,7 +19,7 @@
  * Base States *
  ***************/
 .background {
-  color: #F0F0EC;
+  color: #EBEBE7;
   background-color: #3E434A; }
   .background:backdrop {
     color: #CCCCC6;
@@ -173,7 +173,7 @@ entry {
   border: 1px solid;
   border-radius: 5px;
   transition: all 200ms cubic-bezier(0.25, 0.46, 0.45, 0.94);
-  color: #F7F7F5;
+  color: #F5F5ED;
   border-color: #202226;
   background-color: #33373D;
   box-shadow: inset 0 0 0 1px rgba(57, 142, 231, 0); }
@@ -431,7 +431,7 @@ button {
   border: 1px solid;
   border-radius: 7px;
   transition: all 200ms cubic-bezier(0.25, 0.46, 0.45, 0.94);
-  color: #FCFCFA;
+  color: #F5F5EE;
   outline-color: #485159;
   border-top-color: shade(#292C30, 0.8);
   border-right-color: shade(#292C30, 0.72);

@@ -57,7 +57,7 @@
 .view text,
 iconview text,
 textview text {
-  color: #DFF4F7;
+  color: #DBEFF2;
   background-color: #222F30; }
   .view:backdrop, iconview:backdrop,
   .view text:backdrop,
@@ -431,7 +431,7 @@ button {
   border: 1px solid;
   border-radius: 7px;
   transition: all 200ms cubic-bezier(0.25, 0.46, 0.45, 0.94);
-  color: #D8EDF0;
+  color: #D3E8EB;
   outline-color: #527070;
   border-top-color: shade(#213030, 0.8);
   border-right-color: shade(#213030, 0.72);

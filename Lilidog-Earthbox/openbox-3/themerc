@@ -8,7 +8,7 @@ menu.items.bg.colorTo: #363636
 menu.separator.color: #585858
 
 !! Menu text
-menu.items.text.color: #F2EDDF
+menu.items.text.color: #EDE8DB
 menu.items.justify: left
 menu.items.disabled.text.color: #707070
 
